@@ -1,0 +1,206 @@
+{
+ "_note": "Оценочные длины при 177 сл/мин. После озвучки пересчитать dur по vo.json (переход на первом слове фразы). Плану 11 (P11) соответствует один клип на фразы 10-12; flash 16 = засветка 'наутро'. Длительность каждого плана включает перекрытие следующего перехода.",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "voice": "work/vo.wav",
+ "music": "work/music_bed.mp3",
+ "music_db": -20,
+ "sfx": [
+  {
+   "src": "work/sfx/slap.wav",
+   "t": 12.4,
+   "db": -6
+  },
+  {
+   "src": "work/sfx/door.wav",
+   "t": 36.9,
+   "db": -8
+  },
+  {
+   "src": "work/sfx/glint.wav",
+   "t": 60.6,
+   "db": -8
+  }
+ ],
+ "captions": "work/captions.ass",
+ "loudness": -14,
+ "shots": [
+  {
+   "src": "work/clips/P01.mp4",
+   "in": 0,
+   "dur": 1.4,
+   "_plan": 1
+  },
+  {
+   "src": "work/clips/P02.mp4",
+   "in": 0,
+   "dur": 1.467,
+   "_plan": 2,
+   "transition": {
+    "type": "cut",
+    "frames": 1
+   }
+  },
+  {
+   "src": "work/clips/P03.mp4",
+   "in": 0,
+   "dur": 4.267,
+   "_plan": 3,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P04.mp4",
+   "in": 0,
+   "dur": 3.533,
+   "_plan": 4,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P05.mp4",
+   "in": 0,
+   "dur": 3.567,
+   "_plan": 5,
+   "transition": {
+    "type": "dissolve",
+    "frames": 4
+   }
+  },
+  {
+   "src": "work/clips/P06.mp4",
+   "in": 0,
+   "dur": 3.0,
+   "_plan": 6,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P07.mp4",
+   "in": 0,
+   "dur": 3.867,
+   "_plan": 7,
+   "transition": {
+    "type": "dissolve",
+    "frames": 9
+   }
+  },
+  {
+   "src": "work/clips/P08.mp4",
+   "in": 0,
+   "dur": 2.567,
+   "_plan": 8,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P09.mp4",
+   "in": 0,
+   "dur": 3.133,
+   "_plan": 9,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P10.mp4",
+   "in": 0,
+   "dur": 3.233,
+   "_plan": 10,
+   "transition": {
+    "type": "dissolve",
+    "frames": 4
+   }
+  },
+  {
+   "src": "work/clips/P11.mp4",
+   "in": 0,
+   "dur": 8.8,
+   "_plan": 11,
+   "transition": {
+    "type": "flash",
+    "frames": 16
+   }
+  },
+  {
+   "src": "work/clips/P12.mp4",
+   "in": 0,
+   "dur": 1.3,
+   "_plan": 14,
+   "transition": {
+    "type": "cut",
+    "frames": 1
+   }
+  },
+  {
+   "src": "work/clips/P13.mp4",
+   "in": 0,
+   "dur": 5.267,
+   "_plan": 15,
+   "transition": {
+    "type": "dissolve",
+    "frames": 6
+   }
+  },
+  {
+   "src": "work/clips/P14.mp4",
+   "in": 0,
+   "dur": 3.967,
+   "_plan": 16,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P15.mp4",
+   "in": 0,
+   "dur": 3.033,
+   "_plan": 17,
+   "transition": {
+    "type": "dissolve",
+    "frames": 8
+   }
+  },
+  {
+   "src": "work/clips/P16.mp4",
+   "in": 0,
+   "dur": 4.567,
+   "_plan": 18,
+   "transition": {
+    "type": "dissolve",
+    "frames": 10
+   }
+  },
+  {
+   "src": "work/clips/P17.mp4",
+   "in": 0,
+   "dur": 2.8,
+   "_plan": 19,
+   "transition": {
+    "type": "dissolve",
+    "frames": 5
+   }
+  },
+  {
+   "src": "work/clips/P18.mp4",
+   "in": 0,
+   "dur": 4.7,
+   "_plan": 20,
+   "transition": {
+    "type": "dissolve",
+    "frames": 12
+   }
+  }
+ ]
+}
