@@ -1,0 +1,20 @@
+{
+  "fps": 30, "width": 1080, "height": 1920,
+  "voice": "work/vo.wav",
+  "music": "work/music_bed.mp3", "music_db": -20,
+  "sfx": [{"src": "work/sfx/splash.wav", "t": 0.4, "db": -8},
+          {"src": "work/sfx/whoosh.wav", "t": 1.85, "db": -10}],
+  "captions": "work/captions.ass",
+  "loudness": -14,
+  "shots": [
+    {"src": "work/clips/01_hook.mp4", "in": 0.2, "dur": 2.07},
+    {"src": "work/clips/02_context.mp4", "in": 0.0, "dur": 3.9, "transition": {"type": "dissolve", "frames": 5}},
+    {"src": "work/frames/03_captain.png", "dur": 4.5, "zoom": [1.0, 1.35], "pan": [0.5, 0.45, 0.5, 0.4],
+     "transition": {"type": "dissolve", "frames": 4}},
+    {"src": "work/clips/04_clouds.mp4", "in": 0.5, "dur": 4.4, "transition": {"type": "dissolve", "frames": 6},
+     "grade": {"brightness": -0.03, "saturation": 1.1, "temperature": 7500}},
+    {"src": "work/clips/05_hook_clang.mp4", "in": 0.0, "dur": 2.5, "transition": {"type": "cut"}},
+    {"src": "work/clips/06_flash.mp4", "in": 0.0, "dur": 3.0, "transition": {"type": "flash", "frames": 3}},
+    {"src": "work/clips/07_telescope.mp4", "in": 0.0, "dur": 2.0, "transition": {"type": "iris", "frames": 5}}
+  ]
+}
