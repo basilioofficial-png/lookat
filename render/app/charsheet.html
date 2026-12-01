@@ -1,0 +1,13 @@
+<!doctype html><html><body style="margin:0;background:#9ab">
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+<canvas id="o" width="2400" height="1200"></canvas>
+<script type="module">
+import {drawCharacter} from './chars.js';
+const o=document.getElementById('o').getContext('2d');
+const list=[['she',{expr:'smug',propR:'needle',armR:-150,elbowR:40}],['husband',{expr:'angry',armR:150,purple:1}],['husbandShirt',{expr:'happy',armL:60,armR:60}],['thord',{expr:'sly',talk:0.8}],['aud',{expr:'angry',propR:'sword',armR:60}],['oldwoman',{expr:'sad'}],['lawman',{expr:'neutral',talk:1}],['modern2',{expr:'shock',propR:'ticket',armR:30}]];
+const c=document.createElement('canvas');c.width=600;c.height=1200;const g=c.getContext('2d');
+list.forEach(([l,p],i)=>{drawCharacter(g,l,p);o.drawImage(c,i*300,0,300,600);});
+const list2=[['she',{expr:'shock'}],['she',{expr:'laugh'}],['she',{expr:'happy',propR:'keys',armR:40}],['husbandShirt',{expr:'shock',sweat:1}],['farmer1',{expr:'laugh'}],['farmer2',{expr:'neutral',stride:1,walk:1}],['girl',{expr:'laugh'}],['merchant',{expr:'smug',propR:'brooch',armR:-120,elbowR:20}]];
+list2.forEach(([l,p],i)=>{drawCharacter(g,l,p);o.drawImage(c,i*300,600,300,600);});
+window.ready=true;
+</script></body></html>

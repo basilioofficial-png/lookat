@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+render/node_modules/
+render/voices/
+render/work/
+render/test/
